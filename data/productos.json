@@ -1,0 +1,32 @@
+[
+    {
+        "id": "1",
+        "nombre": "Fallout 4",
+        "precio": 12,
+        "img": "img/fallout4.jpg"
+    },
+    {
+        "id": "2",
+        "nombre": "The Elder Scrolls V: Skyrim",
+        "precio": 24,
+        "img": "img/skyrim.jpg"
+    },
+    {
+        "id": "3",
+        "nombre": "Grand Theft Auto V",
+        "precio": 30,
+        "img": "img/gtav.jpg"
+    },
+    {
+        "id": "4",
+        "nombre": "Dark Souls Remastered",
+        "precio": 32,
+        "img": "img/darksoulsremastered.jpg"
+    },
+    {
+        "id": "5",
+        "nombre": "Red Dead Redemption II",
+        "precio": 60,
+        "img": "img/rdr2.jpg"
+    }
+]
